@@ -26,7 +26,7 @@ Method:
 1. Mash the banana in a bowl until almost smooth.
 2. Beat in the egg, then stir in the oats, 1 tbsp of the peanut butter, and the salt. Rest for 2 minutes so the oats soften.
 3. Melt the butter in a pan over medium heat. Spoon in 4 small pancakes and fry for 2 minutes per side until golden.
-4. Stack them up and top with the yogurt, the remaining peanut butter, and a drizzle of honey.
+4. Stack them high and top with the yogurt, the remaining peanut butter, and a drizzle of honey.
 
 Protein: roughly 24 g per serving, a rough estimate from the ingredients (egg ~6 g + oats ~5 g + peanut butter ~8 g + yogurt ~5 g). One pan, 10 minutes, breakfast done.
 """
